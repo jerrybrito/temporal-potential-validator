@@ -1,0 +1,2 @@
+# Requires: recursive-postponement
+# (Not available on PyPI)
